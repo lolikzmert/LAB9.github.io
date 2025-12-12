@@ -1,0 +1,312 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #2c2c2c;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+}
+
+/* --- ВЕРХНЯЯ ПАНЕЛЬ --- */
+.topbar {
+    width: 100%;
+    background: #d12282;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.topbar-links {
+    display: flex;
+    gap: 15px;
+}
+
+.topbar-links a {
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    position: relative;
+    padding: 5px 0;
+    opacity: 0.9;
+    transition: opacity 0.3s ease;
+}
+
+.topbar-links a:hover {
+    opacity: 1;
+}
+
+.topbar-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fff;
+    transition: width 0.3s ease;
+}
+
+.topbar-links a:hover::after {
+    width: 50%;
+}
+
+.topbar-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Arial', sans-serif;
+    font-size: 15px;
+    color: #fff;
+    cursor: pointer;
+    opacity: 0.9;
+    transition: opacity 0.3s ease;
+}
+
+.topbar-user:hover {
+    opacity: 1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.movie-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.movie-card {
+  background: white;
+  border-radius: 0px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Верхняя секция: постер и информация */
+.movie-header {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  background: linear-gradient(135deg, #16213e 0%, #16213e 100%);
+}
+
+.movie-poster-wrapper {
+  position: relative;
+  flex-shrink: 0;
+  width: 400px;
+}
+
+.movie-poster {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.age-rating {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #bd257f;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Информация справа от постера */
+.movie-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.movie-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #dadae9;
+  margin-bottom: 10px;
+}
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.info-item {
+  display: flex;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #dadae9;
+  min-width: 120px;
+}
+
+.info-value {
+  color: #b6b6c4;
+}
+
+.buy-ticket-btn {
+  background: #bd257f;
+  color: white;
+  border: none;
+  padding: 16px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.buy-ticket-btn:hover {
+  background: #a01d6a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(189, 37, 127, 0.4);
+}
+
+.buy-ticket-btn:active {
+  transform: translateY(0);
+}
+
+/* Секция описания */
+.movie-description-section {
+  padding: 30px;
+  background: #16213e;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #dadae9;
+  margin-bottom: 15px;
+}
+
+.movie-description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #dadae9;
+}
+
+/* Секция трейлера */
+.movie-trailer-section {
+  padding: 30px;
+  background: #16213e;
+  border-top: 1px solid #e9ecef;
+}
+
+.trailer-wrapper {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #000;
+}
+
+.trailer-wrapper iframe {
+  display: block;
+  border-radius: 8px;
+}
+
+.play-trailer-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.play-trailer-btn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.play-trailer-btn.hidden {
+  display: none;
+}
+
+/* Демо-кнопки */
+.demo-controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.demo-btn {
+  background: white;
+  color: #1a1a2e;
+  border: 2px solid #bd257f;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.demo-btn:hover {
+  background: #bd257f;
+  color: white;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .movie-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .movie-poster-wrapper {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .movie-title {
+    font-size: 28px;
+  }
+
+  .buy-ticket-btn {
+    width: 100%;
+  }
+
+  .demo-controls {
+    flex-direction: column;
+  }
+
+  .demo-btn {
+    width: 100%;
+  }
+}
